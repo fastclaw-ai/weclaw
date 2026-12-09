@@ -12,7 +12,7 @@ import (
 )
 
 func TestHTTPAgentChatWithAttachmentsUsesNativeMediaContent(t *testing.T) {
-	for _, model := range []string{"MiniMax-M3.1-Flash", "MiniMax-M3"} {
+	for _, model := range []string{"MiniMax-M4", "MiniMax-M3.1-Flash", "MiniMax-M3"} {
 		t.Run(model, func(t *testing.T) {
 			testHTTPAgentChatWithAttachmentsUsesNativeMediaContent(t, model)
 		})
